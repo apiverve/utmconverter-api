@@ -86,9 +86,11 @@ client = APIVerve::Utmconverter::Client.new(
       "zone": 18,
       "hemisphere": "N",
       "easting": 583959.37,
-      "northing": 4507351
+      "northing": 4507351,
+      "band": "T"
     },
     "formatted": "18N 583959E 4507351N",
+    "formattedWithBand": "18T 583959E 4507351N",
     "datum": "WGS84"
   }
 }
