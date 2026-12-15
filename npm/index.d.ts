@@ -25,11 +25,12 @@ declare module '@apiverve/utmconverter' {
 
 
   interface UTMCoordinateConverterData {
-      conversion: null | string;
-      input:      Input;
-      output:     Output;
-      formatted:  null | string;
-      datum:      null | string;
+      conversion:        null | string;
+      input:             Input;
+      output:            Output;
+      formatted:         null | string;
+      formattedWithBand: null | string;
+      datum:             null | string;
   }
   
   interface Input {
@@ -42,6 +43,7 @@ declare module '@apiverve/utmconverter' {
       hemisphere: null | string;
       easting:    number | null;
       northing:   number | null;
+      band:       null | string;
   }
 
   export default class utmconverterWrapper {
