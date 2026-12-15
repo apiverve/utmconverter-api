@@ -1,6 +1,6 @@
 name: apiverve_utmconverter
 description: "UTM Coordinate Converter provides bidirectional conversion between UTM (Universal Transverse Mercator) coordinates and latitude/longitude using WGS84 datum."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/utmconverter?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/utmconverter-api/tree/main/dart
 

@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_utmconverter: ^1.2.7
+  apiverve_utmconverter: ^1.2.8
 ```
 
 Then run:
@@ -63,9 +63,11 @@ void main() async {
       "zone": 18,
       "hemisphere": "N",
       "easting": 583959.37,
-      "northing": 4507351
+      "northing": 4507351,
+      "band": "T"
     },
     "formatted": "18N 583959E 4507351N",
+    "formattedWithBand": "18T 583959E 4507351N",
     "datum": "WGS84"
   }
 }

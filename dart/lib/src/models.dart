@@ -60,6 +60,7 @@ class UtmconverterData {
   UtmconverterDataInput? input;
   UtmconverterDataOutput? output;
   String? formatted;
+  String? formattedWithBand;
   String? datum;
 
   UtmconverterData({
@@ -67,6 +68,7 @@ class UtmconverterData {
     this.input,
     this.output,
     this.formatted,
+    this.formattedWithBand,
     this.datum,
   });
 
@@ -75,6 +77,7 @@ class UtmconverterData {
       input: json['input'] != null ? UtmconverterDataInput.fromJson(json['input']) : null,
       output: json['output'] != null ? UtmconverterDataOutput.fromJson(json['output']) : null,
       formatted: json['formatted'],
+      formattedWithBand: json['formattedWithBand'],
       datum: json['datum'],
     );
 }
@@ -99,12 +102,14 @@ class UtmconverterDataOutput {
   String? hemisphere;
   num? easting;
   num? northing;
+  String? band;
 
   UtmconverterDataOutput({
     this.zone,
     this.hemisphere,
     this.easting,
     this.northing,
+    this.band,
   });
 
   factory UtmconverterDataOutput.fromJson(Map<String, dynamic> json) => UtmconverterDataOutput(
@@ -112,6 +117,7 @@ class UtmconverterDataOutput {
       hemisphere: json['hemisphere'],
       easting: json['easting'],
       northing: json['northing'],
+      band: json['band'],
     );
 }
 
