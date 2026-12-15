@@ -44,6 +44,9 @@ namespace APIVerve.API.UTMCoordinateConverter
         [JsonProperty("formatted")]
         public string Formatted { get; set; }
 
+        [JsonProperty("formattedWithBand")]
+        public string FormattedWithBand { get; set; }
+
         [JsonProperty("datum")]
         public string Datum { get; set; }
     }
@@ -70,6 +73,9 @@ namespace APIVerve.API.UTMCoordinateConverter
 
         [JsonProperty("northing")]
         public long? Northing { get; set; }
+
+        [JsonProperty("band")]
+        public string Band { get; set; }
     }
 
     public partial class Premium
